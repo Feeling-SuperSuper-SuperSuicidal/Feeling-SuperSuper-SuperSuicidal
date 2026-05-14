@@ -12,4 +12,6 @@ basic info rn:
 
 **Orientation**: AroAce
 
+**Music:** He actually doesn't listen to music. Most he listens to is nature sounds (ex. wind/wind-chimes).
+
 **Struggles:** Strongly introverted; he doesn't like people in general (except Cotama and Doiara), but more specifically women (his mother is to blame). Wystra isn't gonna actively harass/hurt anyone, but he's very protective of his space and can become hostile if provoked/approached directly. Cotama and Doiara often help Wystra navigating any socializing if need be. OCD. Short temper. Potentially autistic (/gen). 

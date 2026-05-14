@@ -1,16 +1,15 @@
-## Hi there 👋
+wahoo more oc wips uh
 
-<!--
-**Feeling-SuperSuper-SuperSuicidal/Feeling-SuperSuper-SuperSuicidal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+basic info rn:
 
-Here are some ideas to get you started:
+**Name:** Wrystra (whis-tra) "Strax" Tora Unie
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`> The Nickname: He just gave it to himself because he got tired of people not knowing how to pronounce his name (whenever (if ever) he meets people).
+
+**Age**: 25
+
+**Height:** 5'10"
+
+**Orientation**: AroAce
+
+**Struggles:** Strongly introverted; he doesn't like people in general (except Cotama and Doiara), but more specifically women (his mother is to blame). Wystra isn't gonna actively harass/hurt anyone, but he's very protective of his space and can become hostile if provoked/approached directly. Cotama and Doiara often help Wystra navigating any socializing if need be. OCD. Short temper. Potentially autistic (/gen). 
